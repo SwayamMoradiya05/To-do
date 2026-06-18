@@ -1,0 +1,268 @@
+.todo-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #abae50;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h1 { 
+  text-align: center; 
+  color: #d70c0c;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.input-group { 
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.edit-input, .edit-textarea {
+  padding: 8px;
+  border: 2px solid #ffc107;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button:hover { 
+  background-color: #218838; 
+}
+
+.submit-btn {
+  align-self: flex-start;
+  padding: 12px 30px;
+  font-size: 16px;
+}
+
+/* Table Styles */
+.table-container {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tasks-table thead {
+  background-color: #f0f0f0;
+  border-bottom: 2px solid #ddd;
+}
+
+.tasks-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  color: #333;
+}
+
+.tasks-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.tasks-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.tasks-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.tasks-table tr.started {
+  background-color: #e8f5e9;
+}
+
+.task-id-cell {
+  font-weight: bold;
+  color: #666;
+  font-size: 12px;
+}
+
+.task-name-cell {
+  font-weight: 500;
+  color: #333;
+  max-width: 150px;
+}
+
+.task-desc-cell {
+  color: #666;
+  max-width: 300px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: #333;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.edit-btn:hover {
+  background-color: #ffb300;
+}
+
+.start-btn {
+  background-color: #007bff;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.start-btn:hover {
+  background-color: #0056b3;
+}
+
+.start-btn.active {
+  background-color: #28a745;
+}
+
+.start-btn.active:hover {
+  background-color: #218838;
+}
+
+.pause-btn {
+  background-color: #ffc107;
+  color: #333;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.pause-btn:hover {
+  background-color: #d46816;
+}
+
+.pause-btn.active {
+  background-color: #119dda;
+}
+
+.pause-btn.active:hover {
+  background-color: #e67e00;
+}
+
+.stop-btn {
+  background-color: #dc3545;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.stop-btn:hover {
+  background-color: #c82333;
+}
+
+.stop-btn.active {
+  background-color: #8b0000;
+}
+
+.stop-btn.active:hover {
+  background-color: #6b0000;
+}
+
+.save-btn {
+  background-color: #28a745;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  padding: 6px 12px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.delete-btn:hover { 
+  background-color: #c82333; 
+}
+
+.empty-msg { 
+  text-align: center; 
+  color: #666;
+  padding: 40px 20px;
+  font-style: italic;
+}
